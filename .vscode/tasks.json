@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./src/main/java/com/phengmengheak/_3_pheng_mengheak_spring_homework001/model/entity/public/fonts/fa-solid-600.ttf"],
+      "args": ["./src/main/java/com/phengmengheak/_3_pheng_mengheak_spring_homework001/model/entity/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
